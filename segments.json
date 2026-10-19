@@ -1,0 +1,22 @@
+{
+  "0": [
+    "High-value store shoppers",
+    "High income and spend, mostly in-store, few web visits.",
+    "Loyalty and premium offers; in-store events."
+  ],
+  "1": [
+    "Low-spend, dormant",
+    "Low income and spend, browse online, no recent purchase.",
+    "Low-cost win-back emails with a discount."
+  ],
+  "2": [
+    "Engaged multi-channel shoppers",
+    "Mid-high income, strong web and store purchases.",
+    "Cross-sell and upsell; online-to-store bundles."
+  ],
+  "3": [
+    "Low-spend, recently active",
+    "Low income and spend, but purchased recently.",
+    "Nurture with deals to grow basket size."
+  ]
+}
