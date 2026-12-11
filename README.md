@@ -60,8 +60,8 @@ Silhouette is highest at K = 2 and K = 3, and the elbow curve has no sharp bend,
 ## Run it yourself
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-name>
+git clone https://github.com/visheshshera/customer-segmentation-project
+cd customer-segmentation-project
 pip install -r requirements.txt
 jupyter notebook customer_segmentation.ipynb
 ```
