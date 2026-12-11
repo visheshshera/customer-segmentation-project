@@ -76,8 +76,7 @@ The dataset has 2,240 customers and 29 columns covering demographics, product sp
 
 ```
 .
-├── notebooks
-│   └── customer_segmentation.ipynb
+├── customer_segmentation.ipynb
 ├── models
 │   ├── features_ranges.pkl
 │   ├── kmeans_model.pkl
